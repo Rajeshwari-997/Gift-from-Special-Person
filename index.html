@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raje's Little World 💛</title>
+
+<style>
+body {
+    background: linear-gradient(135deg,#fff2a8,#ffd54f);
+    font-family: Arial;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.box {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 25px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 5px 20px #c9a227;
+}
+
+.page {
+    display: none;
+    animation: fade 0.5s;
+}
+
+.active {
+    display: block;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    color: #c28b00;
+}
+
+p {
+    color: #66552e;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+button {
+    background: #ffca28;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 25px;
+    font-size: 17px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.mam {
+    font-size: 38px;
+    color: #c28b00;
+    font-weight: bold;
+    margin: 30px 0;
+    text-shadow: 2px 2px 5px #ffe082;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<!-- PAGE 1 -->
+<div class="page active">
+<h1>Welcome to Raje's World 💛</h1>
+<p>A little surprise made with love!</p>
+<button onclick="next()">Start ✨</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+<h1>Meet Raje 🌻</h1>
+<p>
+Some people are like sunshine.<br>
+They make everything brighter<br>
+just by being themselves!
+</p>
+<button onclick="next()">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+<h1>Beautiful Qualities 💛</h1>
+<p>
+🌸 A Good Soul<br>
+💗 Always Caring<br>
+🌻 Kind Hearted<br>
+🦋 Spreads Happiness<br>
+✨ Wonderful Friend<br>
+😊 No Dislikes!
+</p>
+<button onclick="next()">Next ➜</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+<h1>Our Special Bond 💛</h1>
+<p>
+No matter how hard the times get,<br>
+I'll always be there for you. 💛<br><br>
+
+You're the person I share<br>
+all my problems with.<br><br>
+
+Thank you for always being there.<br>
+Our friendship means a lot to me! 🌻
+</p>
+<button onclick="next()">Next ➜</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+<h1>A Special Wish 💌</h1>
+<p>
+May you achieve every goal you dream of<br>
+and turn all your hard work into success.<br><br>
+
+I hope you become a wonderful teacher<br>
+who inspires many students! 🌻<br><br>
+
+You have the kindness and dedication<br>
+to make your dreams come true. 💛
+</p>
+<button onclick="next()">One Last Surprise 🎁</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page">
+<h1>💛 A Special Title 💛</h1>
+
+<div class="mam">
+RAJE MAM 👩‍🏫
+</div>
+
+<p>
+One day, you'll become<br>
+a wonderful teacher! 🌻<br><br>
+
+May all your dreams come true.<br>
+Keep shining and stay happy! 💛
+</p>
+
+<button onclick="restart()">Start Again ↻</button>
+</div>
+
+</div>
+
+<script>
+let current = 0;
+let pages = document.querySelectorAll(".page");
+
+function next() {
+    if (current < pages.length - 1) {
+        pages[current].classList.remove("active");
+        current++;
+        pages[current].classList.add("active");
+    }
+}
+
+function restart() {
+    pages[current].classList.remove("active");
+    current = 0;
+    pages[current].classList.add("active");
+}
+</script>
+
+</body>
+</html>
